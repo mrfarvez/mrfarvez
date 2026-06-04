@@ -1,16 +1,32 @@
-## Hi there 👋
+<h1 align="center">Hi 👋, I'm Farvez Rakib</h1>
+<h3 align="center"> Laravel Developer | QA Engineer</h3>
 
-<!--
-**mrfarvez/mrfarvez** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+### 🌱 Currently Learning
+- PHP
+- Laravel
+- Postman
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 💻 Tech Stack
+- HTML
+- CSS
+- JavaScript
+- Php
+- Laravel
+- MySql
+- React
+
+---
+
+### 📫 Contact Me
+- Email: farvezrakib.official@gmail.com
+
+---
+
+### 🔗 Connect with me
+<p align="left">
+<a href="#"><img src="https://img.icons8.com/color/48/linkedin.png"/>https://www.linkedin.com/in/mrfarvezofficial/</a>
+</p>
